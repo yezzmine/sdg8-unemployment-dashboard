@@ -73,7 +73,6 @@ df['Year'] = df['Year'].astype(int)
 # =========================================================
 # SIDEBAR
 # =========================================================
-st.sidebar.title("📊 Dashboard Filters")
 
 selected_year = st.sidebar.slider(
     "Select Year",
